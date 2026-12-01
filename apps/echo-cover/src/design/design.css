@@ -150,13 +150,13 @@
 }
 .cv .cv-nav {
   position: sticky;
-  bottom: 14px;
+  bottom: calc(28px + env(safe-area-inset-bottom, 0px));
   z-index: 5;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 8px;
   width: min(456px, calc(100% - 24px));
-  margin: 0 auto 14px;
+  margin: 0 auto calc(28px + env(safe-area-inset-bottom, 0px));
   padding: 8px;
   border-radius: 30px;
   background: #fff;
@@ -1558,16 +1558,6 @@
 }
 
 /* ---------- Design audit fixes ---------- */
-/* Floating bottom bar: nothing shows through the gap under it */
-.cv .cv-nav::after {
-  content: "";
-  position: absolute;
-  left: -12px;
-  right: -12px;
-  top: 100%;
-  height: 14px;
-  background: var(--cv-page, #f1f5ff);
-}
 
 /* ---------- High contrast (system setting: Increase contrast / forced colours) ---------- */
 @media (prefers-contrast: more) {
