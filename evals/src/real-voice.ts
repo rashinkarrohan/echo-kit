@@ -1,5 +1,5 @@
 /**
- * Real-voice check: the owner's own recordings of the sample scripts (docs/RECORDING-SCRIPT.md,
+ * Real-voice check: the owner's own recordings of the sample scripts (a fictional recording script kept outside the repo,
  * release in docs/RELEASES.md) go through the app's default speech set-up (whisper-base.en,
  * 8-bit, medicine prompt, Node CPU), one segment at a time, then through the same pipeline
  * and scoring as `pnpm evals`. This measures what reaches the receipt from real speech,

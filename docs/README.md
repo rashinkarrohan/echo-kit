@@ -14,7 +14,6 @@ Start with the main [README](../README.md). Each doc below stands alone.
 
 ## Rules and licences
 
-- [RULES-COMPLIANCE.md](RULES-COMPLIANCE.md): each official rule and how it is met.
 - [SOURCES.md](SOURCES.md): every model, dataset and library, with its licence.
 - [RELEASES.md](RELEASES.md): the people whose voices are used.
 
@@ -22,7 +21,5 @@ Start with the main [README](../README.md). Each doc below stands alone.
 
 - [SPEC-SEED.md](SPEC-SEED.md): the features (F1 to F15) and correctness properties the specs in `.kiro/specs/` came from.
 - [BUILD-GUIDE.md](BUILD-GUIDE.md): the step-by-step plan, one Kiro step per commit (`S<number>: …`).
-- [PLAN.md](PLAN.md): the schedule.
 - [CONTEXT.md](CONTEXT.md): the problem, the users chosen, and ideas dropped.
 - [appendix/DETECTOR-SPEC.md](appendix/DETECTOR-SPEC.md): the detector and cue rules, with test vectors.
-- [RECORDING-SCRIPT.md](RECORDING-SCRIPT.md): the fictional script read for the sample audio.

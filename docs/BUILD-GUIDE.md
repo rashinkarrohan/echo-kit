@@ -215,7 +215,7 @@ Deploy both apps to a free-tier static host that will stay up until **Jan 29, 20
 Finish `README.md`, `docs/CLAIMS.md` (open every source, record the date), `docs/EVIDENCE.md` (eval results, drug-name accuracy, interviews, recall comparison with sample sizes and limits), `docs/SOURCES.md` (every licence), `docs/PRIVACY.md`, `docs/KIRO.md` (all eight prompts with commit links).
 
 ## Step 32: Submission
-Work through `docs/RULES-COMPLIANCE.md` and the submission-day checklist. Submit by Dec 3.
+Check every official rule and the submission form fields. Submit by Dec 3.
 
 ---
 ## Rules Kiro must follow in every step

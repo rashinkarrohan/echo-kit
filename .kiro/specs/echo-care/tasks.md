@@ -16,7 +16,7 @@
   - _Requirements: 6_
 - [x] 23. Sample consult and trust page (S23, Care part)
   - sample mode (`?sample=...&demo=1`, "Try a practice visit" link): in memory, no microphone, no model, works offline (tested); `/trust` reads evals/results.json at build time
-  - [x] actor recordings of care-01 and care-02 (docs/RECORDING-SCRIPT.md) split into the script's segments; `public/samples/*.mp3`, cached offline; Hear it plays them (tested: speech in every segment, `ui/e2e/tests/sample-audio.spec.ts`)
+  - [x] actor recordings of care-01 and care-02 (from a fictional recording script, kept outside the repo) split into the script's segments; `public/samples/*.mp3`, cached offline; Hear it plays them (tested: speech in every segment, `ui/e2e/tests/sample-audio.spec.ts`)
   - [x] signed release recorded in docs/RELEASES.md (Nov 21, 2026); recordings committed
   - _Requirements: 7_
 - [x] 24. Echo Care design pack (S19 polish, Nov 23, 2026)

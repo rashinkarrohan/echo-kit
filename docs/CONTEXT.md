@@ -23,14 +23,6 @@ Live captioning apps marketed for doctor visits; AI scribes with patient summari
 - Shruti (Hindi/English/Hinglish, 29.5 MB, Apache-2.0): Whisper-small scored far worse on Hindi in its published table; stretch goal only.
 - Cost: a small hosted model behind a capped proxy is assumed to cost a fraction of a cent per consult (pricing seen in search, not verified).
 
-## Hackathon facts
-See docs/RULES-COMPLIANCE.md. 12,460 participants on Nov 12, 2026; $100,000 cash. Judging: Stage One pass/fail, then five equal criteria (Impact, Technological Implementation, Design, Innovation, Presentation), 10 points each. Judges may be unlisted and may use automated analysis.
-
-## Lessons from 2025 winners
-InteractionKit (1st): builders' own pain, hard tech hidden, hooks that auto-wire new gestures, fun app plus useful app. Impulse Kit (Best Skeleton Crew): vivid idea, plain JS, short Kiro description. Faxi: real excluded users. Winners had a one-line hook, a real person and a visible demo.
-
 ## Risks
 Hinglish/accent accuracy; hallucination (anchor check); consent and privacy; two apps too similar (mitigated by F14, F15, detectors, distinct outputs); scope; cost during free testing; no tests with hearing-impaired users yet; ownership confirmation.
 
-## Open questions
-Team size (max 3) and Representative. All students (Best Student prize)? Registered for Kiroween 2025 (Ghost prize)? Hosted model and region. Written ownership confirmation (see private/).

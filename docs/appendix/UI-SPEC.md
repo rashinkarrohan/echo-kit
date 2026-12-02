@@ -42,7 +42,7 @@ Echo Cover follows the Echo Cover design pack (mobile 390 px, desktop 1280 px, s
 9. `/trust`: "How Echo did in tests": facts kept, missed, made up (target 0), no quote (target 0), numbers and names flagged, questions marked correctly, runs and last run, and the note that these are scripted conversations, not real purchases.
 Every page has one h1 that takes focus on arrival.
 ## Sample consult mode (both apps)
-A prominent "Play sample consult" button on the home screen runs a bundled scripted consult with its audio and pre-made segments: captions appear on schedule, the receipt (or comparison) builds, anchor chips play the bundled audio. No model download, no microphone, works offline after first load. The audio is an actor reading docs/RECORDING-SCRIPT.md word for word, split at the pauses into the consult's segments (`apps/*/public/samples/*.mp3`). A sample with no recording (the misheard-names test sample) shows "Audio not kept" instead of audio buttons.
+A prominent "Play sample consult" button on the home screen runs a bundled scripted consult with its audio and pre-made segments: captions appear on schedule, the receipt (or comparison) builds, anchor chips play the bundled audio. No model download, no microphone, works offline after first load. The audio is an actor reading a fictional recording script word for word, split at the pauses into the consult's segments (`apps/*/public/samples/*.mp3`). A sample with no recording (the misheard-names test sample) shows "Audio not kept" instead of audio buttons.
 
 ## Definition of done per app
 - Every screen above exists with its states; axe reports zero serious or critical issues; keyboard-only completes the main flow; 200% zoom has no horizontal scroll; reduced motion removes animation.

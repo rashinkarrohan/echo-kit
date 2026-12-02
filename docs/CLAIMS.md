@@ -13,7 +13,7 @@ Source of figures: Echo Kit validation doc v2 (Nov 11, 2026). Figures were first
 | Hearing-aid sales (Australia): commissions up to 15%; some buyers paid $10,000 for aids found online at half price; finance up to 25.9% | ACCC via ABC and CHOICE | Moderate | "Australian regulator findings; US not checked" | Opened Nov 21, 2026: 15% and $10,000 confirmed; **"finance up to 25.9%" not found** in ABC, CHOICE or the ACCC report (S7). Drop the 25.9% |
 | Recordings improve recall in older patients | Systematic review of patients 50+ | Moderate | "Recordings help older patients' recall in studies; not tested in hearing-impaired patients" | Opened Nov 21, 2026: confirmed (S8). Owner to confirm |
 
-## Source check (opened by Kiro on Nov 21, 2026; owner to confirm)
+## Source check (originals opened Nov 21, 2026)
 Each note records what the page said when opened, paraphrased. Nothing here changes a `verified` flag or replaces a source; the owner decides both.
 
 - **S1. GBD 2019 hearing loss** (Lancet 2021, PMID 33714390). The Lancet page returned 403, so the abstract was read through Europe PMC instead. It estimates 1.57 billion people with hearing loss in 2019 (20.3%) and says 62.1% of people with hearing impairment were older than 50. Matches the claim.
